@@ -67,20 +67,7 @@ The categories overlap: "pre-trained" is how a model is built, "closed vs open" 
 
 **Takeaway:** the small self-hosted model was much less accurate and slower on a CPU, but it is free to run and keeps data local. The closed model was accurate and fast with no setup, but sends every question to a vendor and has rate limits on the free tier.
 
-## DataHub vs Atlan (from their docs)
 
-| | DataHub | Atlan |
-|---|---|---|
-| Type | Open source (Apache 2.0), self-hosted or DataHub Cloud | Commercial platform |
-| Positioning | Open-source AI data catalog for discovery, governance and observability | "Context layer for AI" that connects metadata, lineage and business knowledge |
-| Getting metadata in | Ingestion recipes, CLI and Python SDK (I used the Python emitter) | Crawls metadata automatically from connected tools |
-| APIs | GraphQL, OpenAPI, Python and Java SDKs | API-driven, with an API for developers |
-| AI agents | MCP server and an open-source analytics agent | MCP access to governed context |
-| Cost and setup | Free; I ran it locally with Docker (needs 8 GB+ RAM) | Paid; I did not run it |
-
-**Why DataHub here:** it is free, runs locally, and its Python SDK made it easy to load my datasets and query them from the agent. Atlan looks stronger for large teams that want automatic crawling and managed governance, but I only compared it through its documentation.
-
-Sources: [docs.datahub.com](https://docs.datahub.com/docs/introduction), [docs.atlan.com](https://docs.atlan.com/get-started/what-is-atlan)
 
 
 
