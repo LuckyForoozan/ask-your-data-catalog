@@ -1,0 +1,70 @@
+[
+  {
+    "name": "iris",
+    "title": "Iris Species",
+    "description": "Classic dataset from R.A. Fisher's 1936 paper 'The Use of Multiple Measurements in Taxonomic Problems'. Three iris species with 50 samples each. One species is linearly separable from the other two; the other two are not linearly separable from each other.",
+    "owner": "UCI Machine Learning",
+    "source": "Kaggle",
+    "url": "https://www.kaggle.com/datasets/uciml/iris",
+    "license": "CC0: Public Domain",
+    "tags": ["biology", "classification", "tabular"],
+    "rows": 150,
+    "columns": [
+      {"name": "Id", "type": "int"},
+      {"name": "SepalLengthCm", "type": "float"},
+      {"name": "SepalWidthCm", "type": "float"},
+      {"name": "PetalLengthCm", "type": "float"},
+      {"name": "PetalWidthCm", "type": "float"},
+      {"name": "Species", "type": "string"}
+    ],
+    "update_frequency": "Not specified",
+    "last_updated": "10 years ago",
+    "collaborators": 1
+  },
+    {
+    "name": "red_wine_quality",
+    "title": "Red Wine Quality",
+    "description": "Red variant of the Portuguese 'Vinho Verde' wine (Cortez et al., 2009). Only physicochemical inputs and a sensory quality output are available (no grape type, brand or price). Can be used for classification or regression; quality classes are ordered and imbalanced (many more normal wines than excellent or poor ones). Also available from the UCI Machine Learning Repository.",
+    "owner": "UCI Machine Learning",
+    "source": "Kaggle",
+    "url": "https://www.kaggle.com/datasets/uciml/red-wine-quality-cortez-et-al-2009",
+    "original_source": "https://archive.ics.uci.edu/ml/datasets/wine+quality",
+    "license": "Database: Open Database, Contents: Database Contents",
+    "tags": ["food and drink", "classification", "regression", "tabular"],
+    "rows": 1599,
+    "columns": [
+      {"name": "fixed acidity", "type": "float"},
+      {"name": "volatile acidity", "type": "float"},
+      {"name": "citric acid", "type": "float"},
+      {"name": "residual sugar", "type": "float"},
+      {"name": "chlorides", "type": "float"},
+      {"name": "free sulfur dioxide", "type": "float"},
+      {"name": "total sulfur dioxide", "type": "float"},
+      {"name": "density", "type": "float"},
+      {"name": "pH", "type": "float"},
+      {"name": "sulphates", "type": "float"},
+      {"name": "alcohol", "type": "float"},
+      {"name": "quality", "type": "int", "description": "Target: sensory score 0–10"}
+    ],
+ "update_frequency": "Not specified",
+    "last_updated": "9 years ago",
+    "collaborators": 1  },
+      {
+    "name": "financial_sentiment",
+    "title": "Financial Sentiment Analysis",
+    "description": "Financial sentences with sentiment labels, combining two datasets (FiQA and Financial PhraseBank) into one CSV. Intended for financial sentiment analysis research. Citation: Malo et al., 'Good debt or bad debt: Detecting semantic orientations in economic texts', JASIST 65.4 (2014): 782-796.",
+    "owner": "sbhatti",
+    "source": "Kaggle",
+    "url": "https://www.kaggle.com/datasets/sbhatti/financial-sentiment-analysis",
+    "license": "CC0: Public Domain",
+    "tags": ["business", "tabular", "finance", "nlp"],
+    "rows": 5842,
+    "columns": [
+      {"name": "Sentence", "type": "string"},
+      {"name": "Sentiment", "type": "string", "description": "Label: positive, negative or neutral"}
+    ],
+    "update_frequency": "Never",
+    "last_updated": "5 years ago",
+    "collaborators": 0
+  }
+]

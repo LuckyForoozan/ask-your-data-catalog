@@ -1,0 +1,22 @@
+[
+  {"id": 1, "question": "Which dataset has financial sentiment and who owns it?", "expected": ["financial sentiment", "sbhatti"]},
+  {"id": 2, "question": "Who owns the iris dataset?", "expected": ["UCI Machine Learning"]},
+  {"id": 3, "question": "Who owns the red wine quality dataset?", "expected": ["UCI Machine Learning"]},
+  {"id": 4, "question": "How many rows does the iris dataset have?", "expected": ["150"]},
+  {"id": 5, "question": "How many rows does the red wine quality dataset have?", "expected": ["1599"]},
+  {"id": 6, "question": "How many rows does the financial sentiment dataset have?", "expected": ["5842"]},
+  {"id": 7, "question": "Which datasets are owned by UCI Machine Learning?", "expected": ["iris", "wine"]},
+  {"id": 8, "question": "What license does the financial sentiment dataset use?", "expected": ["CC0"]},
+  {"id": 9, "question": "What license does the iris dataset use?", "expected": ["CC0"]},
+  {"id": 10, "question": "Which dataset is tagged NLP?", "expected": ["financial sentiment"]},  
+  {"id": 11, "question": "Which dataset is about biology?", "expected": ["iris"]},
+  {"id": 12, "question": "What is the target column in the red wine dataset?", "expected": ["quality"]},
+  {"id": 13, "question": "What sentiment labels does the financial sentiment dataset use?", "expected": ["positive", "negative", "neutral"]},
+  {"id": 14, "question": "Which two datasets were combined to make the financial sentiment dataset?", "expected": ["FiQA", "PhraseBank"]},
+  {"id": 15, "question": "Which dataset can be used for regression?", "expected": ["wine"]},
+  {"id": 16, "question": "How many columns does the iris dataset have?", "expected": ["6"]},
+  {"id": 17, "question": "Which dataset has a column called pH?", "expected": ["wine"]},
+  {"id": 18, "question": "Which dataset was updated most recently?", "expected": ["financial sentiment"]},  
+  {"id": 19, "question": "Who wrote the paper cited by the financial sentiment dataset?", "expected": ["Malo"]},
+  {"id": 20, "question": "Is there a dataset with AAPL stock prices?", "expected": [], "answerable": false}
+]
