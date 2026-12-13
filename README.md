@@ -7,6 +7,16 @@ PostHog logs every query with its model, latency, tokens, answer and correctness
 A PostHog dashboard compares accuracy, speed and token usage per model over 20 test questions.
 
 ## Architecture
+| Icon | Technology | Role |
+|---|---|---|
+| <img src="https://cdn.simpleicons.org/python/3776AB" width="28"> | Python 3.14 | Agent, loader and evaluation code |
+| 🗂️ | DataHub | Self-hosted metadata catalog (descriptions, owners, tags) |
+| <img src="https://cdn.simpleicons.org/docker/2496ED" width="28"> | Docker | Runs DataHub locally |
+| <img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="28"> | Gemini API | Closed model (gemini-3.5-flash-lite) |
+| 🧠 | Qwen2.5-1.5B | Open, pre-trained model |
+| <img src="https://cdn.simpleicons.org/ollama/000000" width="28"> | Ollama | Serves Qwen on my own machine (self-hosted) |
+| <img src="https://cdn.simpleicons.org/posthog/F9BD2B" width="28"> | PostHog | Logs queries and compares models on a dashboard |
+| <img src="https://cdn.simpleicons.org/github/181717" width="28"> | GitHub Codespaces | Development environment |
 
 ```mermaid
 flowchart LR
