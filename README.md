@@ -17,17 +17,6 @@ flowchart LR
     B <-->|self-hosted model| E[Ollama<br/>Qwen2.5-1.5B]
     B -->|events: model, latency,<br/>tokens, answer, correct| F[PostHog<br/>dashboard]
     G[load_catalog.py<br/>catalog.json] -->|ingest| C
-```
-
-```mermaid
-flowchart LR
-    A[questions.json<br/>20 test questions] --> B[agent.py]
-    B -->|search_catalog tool| C[(DataHub<br/>Docker quickstart)]
-    C -->|metadata| B
-    B <-->|closed model| D[Gemini API<br/>gemini-3.5-flash-lite]
-    B <-->|self-hosted model| E[Ollama<br/>Qwen2.5-1.5B]
-    B -->|events: model, latency,<br/>tokens, answer, correct| F[PostHog<br/>dashboard]
-    G[load_catalog.py<br/>catalog.json] -->|ingest| C
 
     classDef data fill:#1e3a8a,stroke:#0f172a,color:#ffffff,stroke-width:2px
     classDef agent fill:#4c1d95,stroke:#0f172a,color:#ffffff,stroke-width:2px
@@ -59,6 +48,7 @@ flowchart LR
 | qwen2.5:1.5b (self-hosted) | 9/19 | ~8 s |
 
 ![PostHog dashboard]
+
 <img width="1280" height="808" alt="image" src="https://github.com/user-attachments/assets/d26e13e0-a399-4d68-a067-aa213570cf17" />
 
 
